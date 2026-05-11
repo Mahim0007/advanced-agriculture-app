@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Smart Plant - Web Demo",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "web-server",
+      "args": [
+        "--web-hostname",
+        "127.0.0.1",
+        "--web-port",
+        "5300"
+      ]
+    },
+    {
+      "name": "Smart Plant - Web Firebase",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "web-server",
+      "args": [
+        "--web-hostname",
+        "127.0.0.1",
+        "--web-port",
+        "5300",
+        "--dart-define-from-file",
+        ".env.json"
+      ]
+    },
+    {
+      "name": "Smart Plant - Current Device",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

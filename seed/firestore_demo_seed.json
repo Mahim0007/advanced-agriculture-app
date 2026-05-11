@@ -1,0 +1,87 @@
+{
+  "farms": {
+    "demo-greenhouse": {
+      "lastUpdated": "2026-05-11T08:30:00.000Z",
+      "weather": {
+        "temperature": 28,
+        "humidity": 65,
+        "condition": "Partly Cloudy"
+      },
+      "metrics": [
+        {
+          "id": "soil_moisture_1",
+          "value": 42,
+          "status": "optimal",
+          "statusText": "Optimal",
+          "history": [31, 55, 64, 72, 58, 39, 52, 77, 48, 36, 44, 61, 57]
+        },
+        {
+          "id": "soil_moisture_2",
+          "value": 38,
+          "status": "warning",
+          "statusText": "Slightly Dry",
+          "history": [35, 41, 37, 53, 47, 39, 58, 45, 52, 42, 55, 49, 62]
+        },
+        {
+          "id": "soil_ph",
+          "value": 6.4,
+          "status": "optimal",
+          "statusText": "Optimal",
+          "history": [6.1, 6.2, 6.5, 6.4, 6.3, 6.6, 6.2, 6.5, 6.4, 6.7, 6.3, 6.4]
+        },
+        {
+          "id": "soil_temperature",
+          "value": 26.7,
+          "status": "normal",
+          "statusText": "Normal",
+          "history": [24, 25, 26, 26.5, 27, 26.7, 26.1, 26.6, 27.2, 26.4, 26.8]
+        }
+      ],
+      "irrigation": {
+        "autoMode": true,
+        "systemActive": true,
+        "nextIrrigation": "2026-05-11T18:00:00.000Z",
+        "lastDurationMinutes": 10,
+        "logs": [
+          {
+            "title": "Irrigation Started",
+            "subtitle": "Zone 1 watered automatically",
+            "time": "2026-05-10T18:00:00.000Z"
+          }
+        ]
+      },
+      "alerts": [
+        {
+          "title": "Low Soil Moisture",
+          "message": "Zone 2 moisture is below threshold (30%)",
+          "level": "warning",
+          "time": "2026-05-11T08:20:00.000Z"
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "Increase irrigation frequency",
+          "message": "Low moisture trend detected in hot weather",
+          "icon": "water"
+        },
+        {
+          "title": "Maintain soil pH between 6.0 - 7.0",
+          "message": "Best range for nutrient absorption",
+          "icon": "ph"
+        }
+      ],
+      "devices": [
+        {
+          "name": "ESP32 Controller",
+          "status": "Online",
+          "lastSeen": "2026-05-11T08:30:00.000Z"
+        }
+      ],
+      "profile": {
+        "name": "Sheikh Mahim",
+        "phone": "0112410382",
+        "plan": "Premium User"
+      }
+    }
+  }
+}
